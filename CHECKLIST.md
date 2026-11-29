@@ -1,4 +1,4 @@
-#LEVEL 2
+# LEVEL 2
 
 # Submission checklist
 Status of the required features for each project and how they were checked. "Checked" means an automated or manual check was run; items that depend on something outside this repository are listed at the end.

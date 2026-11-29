@@ -1,0 +1,91 @@
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 4rem;
+  gap: 0.7rem;
+}
+
+.key {
+  appearance: none;
+  border: 0;
+  border-radius: 0.8rem;
+  background: var(--key-bg);
+  color: var(--key-text);
+  font: inherit;
+  font-size: 1.4rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--key-shadow);
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.key:hover {
+  filter: brightness(0.97);
+}
+
+.key:active,
+.key.is-pressed {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 var(--key-shadow);
+}
+
+.key:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.key--utility {
+  background: var(--utility-bg);
+  font-size: 1.15rem;
+}
+
+.key--operator {
+  background: var(--operator-bg);
+  color: #ffffff;
+  box-shadow: 0 3px 0 var(--operator-shadow);
+  font-size: 1.6rem;
+}
+
+.key--operator:active,
+.key--operator.is-pressed {
+  box-shadow: 0 0 0 var(--operator-shadow);
+}
+
+.key--equals {
+  background: var(--equals-bg);
+  color: #ffffff;
+  box-shadow: 0 3px 0 var(--equals-shadow);
+  font-size: 1.6rem;
+}
+
+.key--equals:active,
+.key--equals.is-pressed {
+  box-shadow: 0 0 0 var(--equals-shadow);
+}
+
+.key--zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 1.6rem;
+}
+
+@media (max-width: 360px) {
+  .keypad {
+    grid-auto-rows: 3.5rem;
+    gap: 0.55rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .keypad {
+    grid-auto-rows: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .key {
+    transition: none;
+  }
+}

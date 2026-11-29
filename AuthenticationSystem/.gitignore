@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# SQLite databases and their side files (they contain local user data)
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+database/data/*
+!database/data/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Generated and OS files
+coverage/
+.DS_Store
+Thumbs.db

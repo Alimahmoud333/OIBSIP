@@ -1,0 +1,21 @@
+{
+  "name": "gatehouse-auth-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express and SQLite backend for the Gatehouse authentication system (OASIS INFOBYTE Web Development Level 2).",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node src/db/migrate.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1"
+  }
+}

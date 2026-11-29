@@ -1,0 +1,38 @@
+app-header {
+  display: contents;
+}
+
+.app-header {
+  background: var(--header);
+  color: #ffffff;
+}
+
+.app-header__inner {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 4.5rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.app-header__title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.app-header__date {
+  margin: 0;
+  color: #b9bfdc;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 40rem) {
+  .app-header__inner {
+    padding-bottom: 4rem;
+  }
+}

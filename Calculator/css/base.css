@@ -1,0 +1,81 @@
+:root {
+  --page-bg: #cfd6d8;
+  --body-bg: #eceff0;
+  --body-edge: #b5bfc2;
+  --display-bg: #17211f;
+  --display-text: #cdeedd;
+  --display-muted: #7f9a8f;
+  --display-error: #ffb59e;
+  --key-bg: #ffffff;
+  --key-shadow: #aeb8bb;
+  --key-text: #1c2628;
+  --utility-bg: #c9d2d4;
+  --operator-bg: #0f5c63;
+  --operator-shadow: #08383c;
+  --equals-bg: #e4572e;
+  --equals-shadow: #a63a19;
+  --focus: #1b6ef3;
+
+  --font-ui: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-numeric: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--page-bg);
+  color: var(--key-text);
+  font-family: var(--font-ui);
+}
+
+.stage {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 1.5rem 1rem;
+}
+
+.calculator {
+  width: min(100%, 22rem);
+  padding: 1rem;
+  background: var(--body-bg);
+  border-radius: 1.5rem;
+  box-shadow:
+    0 1px 0 #ffffff inset,
+    0 0 0 1px var(--body-edge),
+    0 24px 40px -18px rgba(23, 33, 31, 0.45);
+}
+
+@media (max-width: 360px) {
+  .calculator {
+    padding: 0.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .calculator {
+    width: 26rem;
+    padding: 1.25rem;
+  }
+}
+
+@media (max-height: 560px) and (orientation: landscape) {
+  .stage {
+    justify-content: flex-start;
+  }
+}

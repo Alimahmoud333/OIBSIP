@@ -1,0 +1,57 @@
+site-footer {
+  display: contents;
+}
+
+.site-footer {
+  padding: 4rem 0 3rem;
+  background: var(--blueprint-deep);
+  color: #d5e2ec;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.site-footer h2 {
+  margin-bottom: 1rem;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.footer__grid {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.footer__list {
+  margin: 1rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.footer__list li {
+  margin-bottom: 0.4rem;
+}
+
+.site-footer a {
+  color: #ffffff;
+  text-decoration-color: var(--amber);
+  text-underline-offset: 0.2em;
+}
+
+.footer__note {
+  margin-top: 1.5rem;
+  color: #a9bfd0;
+}
+
+.footer__top {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+@media (min-width: 52rem) {
+  .footer__grid {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 4rem;
+  }
+}

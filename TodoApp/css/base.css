@@ -1,0 +1,145 @@
+:root {
+  --page: #f1f2f8;
+  --surface: #ffffff;
+  --ink: #1c2033;
+  --muted: #565c78;
+  --line: #dcdeed;
+  --header: #1c2033;
+  
+  --primary: #2f3fd0;
+  --primary-dark: #222fa6;
+  --focus: #2f3fd0;
+  
+  --high: #c0283a;
+  --high-bg: #fde8ea;
+  --medium: #8a5300;
+  --medium-bg: #fff0d4;
+  --low: #176b60;
+  --low-bg: #dcf2ee;
+  --done: #2a7a4b;
+  --done-bg: #e1f3e8;
+  
+  --radius: 0.75rem;
+  --font: "DM Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.layout {
+  max-width: 52rem;
+  margin: -3rem auto 0;
+  padding: 0 1.25rem 4rem;
+}
+
+.field {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.8rem;
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid #b9bdd6;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.field:focus-visible {
+  outline-offset: 0;
+  border-color: var(--primary);
+}
+
+.field[aria-invalid="true"] {
+  border-color: var(--high);
+}
+
+.button {
+  min-height: 2.75rem;
+  padding: 0.55rem 1.1rem;
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid #b9bdd6;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.button:hover {
+  background: #f1f2fa;
+}
+
+.button--primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.button--primary:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.button--danger {
+  background: var(--high);
+  border-color: var(--high);
+  color: #ffffff;
+}
+
+.button--danger:hover {
+  background: #9f1f2f;
+  border-color: #9f1f2f;
+}
+
+.button--small {
+  min-height: 2.25rem;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+.button--danger-text {
+  color: var(--high);
+}
+
+.button--danger-text:hover {
+  background: var(--high-bg);
+  border-color: var(--high);
+}
+
+.field-error {
+  margin: 0.5rem 0 0;
+  color: var(--high);
+  font-size: 0.92rem;
+  font-weight: 500;
+}

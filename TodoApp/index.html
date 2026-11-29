@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Taskboard: a to-do app with priorities, search, filters and sorting. Tasks are saved in your browser.">
+  <title>Taskboard: To-Do App</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="components/app-header/app-header.css">
+  <link rel="stylesheet" href="components/summary-stats/summary-stats.css">
+  <link rel="stylesheet" href="components/task-form/task-form.css">
+  <link rel="stylesheet" href="components/task-toolbar/task-toolbar.css">
+  <link rel="stylesheet" href="components/task-section/task-section.css">
+  <link rel="stylesheet" href="components/confirm-dialog/confirm-dialog.css">
+  <link rel="stylesheet" href="components/toast-region/toast-region.css">
+  <link rel="stylesheet" href="components/task-card/task-card.css">
+</head>
+<body>
+  <app-header></app-header>
+
+  <main class="layout">
+    <summary-stats></summary-stats>
+    <task-form></task-form>
+    <task-toolbar></task-toolbar>
+    <task-section name="pending" heading="Pending tasks"></task-section>
+    <task-section name="completed" heading="Completed tasks"></task-section>
+  </main>
+
+  <confirm-dialog></confirm-dialog>
+  <toast-region></toast-region>
+
+  <noscript>Taskboard needs JavaScript to run.</noscript>
+
+  <script src="js/task-core.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/dom-utils.js"></script>
+  <script src="components/app-header/app-header.js"></script>
+  <script src="components/summary-stats/summary-stats.js"></script>
+  <script src="components/task-form/task-form.js"></script>
+  <script src="components/task-toolbar/task-toolbar.js"></script>
+  <script src="components/task-section/task-section.js"></script>
+  <script src="components/confirm-dialog/confirm-dialog.js"></script>
+  <script src="components/toast-region/toast-region.js"></script>
+  <script src="components/task-card/task-card.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

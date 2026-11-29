@@ -1,0 +1,33 @@
+task-form {
+  display: contents;
+}
+
+.add-form {
+  margin-bottom: 1rem;
+  padding: 1.1rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: 0 1px 2px rgba(28, 32, 51, 0.06), 0 8px 20px -12px rgba(28, 32, 51, 0.25);
+}
+
+.add-form__label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.add-form__row {
+  display: grid;
+  grid-template-columns: 1fr 10.5rem auto;
+  gap: 0.6rem;
+}
+
+@media (max-width: 40rem) {
+  .add-form__row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .add-form__input {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,48 @@
+task-section {
+  display: contents;
+}
+
+.task-section {
+  margin-bottom: 2rem;
+}
+
+.task-section__title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.count {
+  min-width: 1.7rem;
+  padding: 0.05rem 0.5rem;
+  background: var(--ink);
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.task-section--completed .count {
+  background: var(--done);
+}
+
+.task-list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.empty {
+  margin: 0;
+  padding: 1.75rem 1rem;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px dashed #c3c7e0;
+  border-radius: var(--radius);
+  color: var(--muted);
+  text-align: center;
+}

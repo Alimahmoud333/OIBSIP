@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browser calculator built with HTML, CSS and vanilla JavaScript.">
+  <title>Calculator</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="components/calculator-display/calculator-display.css">
+  <link rel="stylesheet" href="components/calculator-keypad/calculator-keypad.css">
+  <link rel="stylesheet" href="components/keyboard-hint/keyboard-hint.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="calculator" aria-label="Calculator">
+      <calculator-display class="display" id="display"></calculator-display>
+      <calculator-keypad class="keypad" id="keypad"></calculator-keypad>
+    </section>
+
+    <keyboard-hint></keyboard-hint>
+  </main>
+
+  <noscript>This calculator needs JavaScript to run.</noscript>
+
+  <script src="js/calculator-engine.js"></script>
+  <script src="components/calculator-display/calculator-display.js"></script>
+  <script src="components/calculator-keypad/calculator-keypad.js"></script>
+  <script src="components/keyboard-hint/keyboard-hint.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

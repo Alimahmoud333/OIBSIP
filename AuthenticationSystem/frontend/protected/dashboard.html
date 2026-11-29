@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Gatehouse</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="dashboard-page">
+  <header class="topbar">
+    <div class="topbar__inner">
+      <span class="brand brand--dark">Gatehouse</span>
+      <button class="button button--ghost" type="button" id="logout-button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <p class="message message--error" id="logout-error" role="alert" hidden></p>
+
+    <section id="state-loading" aria-live="polite">
+      <p class="dashboard__loading">Checking your session&hellip;</p>
+    </section>
+
+    <section id="state-problem" hidden>
+      <h1 class="dashboard__title">We could not load your account</h1>
+      <p>Something went wrong while loading your details. Your session is still active.</p>
+      <button class="button button--inline" type="button" id="retry-button">Try again</button>
+    </section>
+
+    <section id="state-content" hidden>
+      <h1 class="dashboard__title">Welcome, <span id="welcome-name"></span></h1>
+      <p class="dashboard__lead">You are signed in. Only signed-in users can see this page: the server checks your session before it sends it.</p>
+
+      <div class="panel">
+        <h2 class="panel__title">Your account</h2>
+        <dl class="details">
+          <div><dt>Name</dt><dd id="detail-name"></dd></div>
+          <div><dt>Email</dt><dd id="detail-email"></dd></div>
+          <div><dt>Member since</dt><dd id="detail-since"></dd></div>
+        </dl>
+      </div>
+
+      <p class="dashboard__note">For your safety you are signed out automatically after a period of inactivity.</p>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">Gatehouse needs JavaScript to show your account.</p></noscript>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

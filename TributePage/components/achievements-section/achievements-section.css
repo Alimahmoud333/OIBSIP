@@ -1,0 +1,28 @@
+achievements-section {
+  display: contents;
+}
+
+.achievements {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+}
+
+.achievement {
+  padding: 1.5rem 0 0;
+  border-top: 4px solid var(--blueprint);
+}
+
+.achievement p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.honours {
+  max-width: 40rem;
+  margin: 3rem 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid rgba(22, 34, 44, 0.3);
+  font-style: italic;
+}

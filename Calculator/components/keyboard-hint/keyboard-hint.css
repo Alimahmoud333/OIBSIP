@@ -1,0 +1,27 @@
+keyboard-hint {
+  display: contents;
+}
+
+.hint {
+  max-width: 22rem;
+  margin: 0;
+  color: #43545a;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+kbd {
+  padding: 0.05rem 0.35rem;
+  background: #ffffff;
+  border: 1px solid var(--body-edge);
+  border-radius: 0.3rem;
+  font-family: var(--font-numeric);
+  font-size: 0.8rem;
+}
+
+@media (max-height: 560px) and (orientation: landscape) {
+  .hint {
+    display: none;
+  }
+}
